@@ -7,8 +7,8 @@
     * `Footer`
 
 ## Session Form 
-* SessionFormModal 
-    * SessionForm
+* `SessionFormModal` 
+    * `SessionForm`
 
 ## Dashboard + Watchlist 
 
