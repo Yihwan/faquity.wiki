@@ -1,13 +1,13 @@
 # Bluebird Component Hierarchy 
 
-##General 
+## General 
 
-##Session Form 
+## Session Form 
 
-##Dashboard + Watchlist 
+## Dashboard + Watchlist 
 
-##Collection Index
+## Collection Index
 
-##Asset Detail 
+## Asset Detail 
 
-##Asset Search 
+## Asset Search 
