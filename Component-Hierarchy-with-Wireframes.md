@@ -16,14 +16,14 @@
     * `WatchlistIndexItem`
 * `DashboardChart`
 
-![dashboard watchlist](https://imgur.com/a/rtx8n)
+![dashboard watchlist](https://i.imgur.com/k8tbN0S.png)
 
 ## Asset Index
 * `AssetIndex`
     * `AssetIndexItem`
 * `FilterMenu`
 
-![asset index](https://imgur.com/a/q3pbH)
+![asset index](https://i.imgur.com/jMhLu6D.png)
 
 ## Asset Detail 
 * `AssetShow`
@@ -31,4 +31,4 @@
     * `AssetInfo`
 * `TradeForm`
 
-![asset detail](https://imgur.com/a/sDotD)
+![asset detail](https://i.imgur.com/9dkWp5r.png)
