@@ -1,6 +1,8 @@
 # Bluebird Component Hierarchy 
 
 ## General 
+* `App`
+** NavBar
 
 ## Session Form 
 
