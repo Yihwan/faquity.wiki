@@ -3,6 +3,7 @@
 ## General 
 * `App`
     * `NavBar`
+        * `AssetSearch`
     * `MainPage`
     * `Footer`
 
@@ -11,6 +12,8 @@
     * `SessionForm`
 
 ## Dashboard + Watchlist 
+* `WatchlistIndex` 
+    * `WatchlistIndexItem`
 
 ## Collection Index
 
