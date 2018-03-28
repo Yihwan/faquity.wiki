@@ -14,9 +14,15 @@
 ## Dashboard + Watchlist 
 * `WatchlistIndex` 
     * `WatchlistIndexItem`
+* `DashboardChart`
 
 ## Collection Index
+* `AssetIndex`
+    * `AssetIndexItem`
+* `FilterMenu`
 
 ## Asset Detail 
-
-## Asset Search 
+* `AssetShow`
+    * `AssetChart`
+    * `AssetInfo`
+* `TradeForm`
