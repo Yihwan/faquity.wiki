@@ -2,8 +2,7 @@
 
 ## General 
 * `App`
-
-** NavBar
+  NavBar
 
 ## Session Form 
 
