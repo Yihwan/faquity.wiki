@@ -1,4 +1,4 @@
-# Bluebird Component Hierarchy 
+# Robinhood-Clone Component Hierarchy 
 
 ## General 
 * `App`
