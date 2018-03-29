@@ -1,7 +1,7 @@
 # Schema Information
 
 
-[![](https://i.imgur.com/3sTztl7.png)](https://camo.githubusercontent.com/0eb8bbe904c22277b08e1896e37202f408c8dfd6/68747470733a2f2f692e696d6775722e636f6d2f7a6f65674573422e706e67)
+[![](https://i.imgur.com/3sTztl7.png)](https://camo.githubusercontent.com/f48ac5e628a8ca6f07b2282e2960be1668cf0a50/68747470733a2f2f692e696d6775722e636f6d2f3373547a746c372e706e67)
 
 User
 -
