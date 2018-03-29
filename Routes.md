@@ -1,6 +1,6 @@
 # Frontend Routes 
 
-# API Endpoints
+## API Endpoints
 * `/login`
 * `/signup`
 * `/` - dashboard, post login
