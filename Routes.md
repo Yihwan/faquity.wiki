@@ -1,9 +1,27 @@
-# Frontend Routes 
-
-## API Endpoints
+## Frontend Routes 
 * `/login`
 * `/signup`
-* `/` - dashboard, post login
-* `/assets/${symbol}` - Asset Detail page
-* `/collections/${collectionName}` - Collections Index page
+* `/dashboard` - homepage: portfolio performance chart, portfolio, watchlist 
+* `/assets/:symbol` - asset detail page 
+* `/collections/:collectionName` - named collection index 
+* `/assets` - potential "all assets index view," separate from "collections"
 
+## API Endpoints
+### `users`
+* `POST /api/users` - sign up 
+* `PATCH /api/users/:id` - update user information, most often a user's "buying power" 
+
+### `assets`
+* `GET /api/assets/:symbol or :id` - returns a single asset 
+* `get /api/assets` - to populate possible "all assets index view," separate from "collections"
+
+### `watchlists`
+* `GET /api/watchlists/:id` - gets a user's watchlist
+* `PATCH /api/watchlists/:id` - updates a user's watchlist  
+
+### `portfolios`
+* `GET /api/portfolios/:id` - gets a user's portfolio
+* `PATCH /api/portfolios/:id` - updates a user's portfolio
+
+### `collections`
+* `GET /api/collection/:name` - gets a collection to display as an index
