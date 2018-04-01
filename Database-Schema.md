@@ -15,7 +15,6 @@
 * `name` string not_null
 * `description` string 
 * `ceo` string 
-* `industry` string 
 * `num_employees` int 
 * `year_founded` int 
 * `headquarters` string 
