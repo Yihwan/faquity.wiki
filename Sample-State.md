@@ -1,5 +1,4 @@
-`
-const store = {
+`const store = {
   // Entities Slice
   entities: {
 
