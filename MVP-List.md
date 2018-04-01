@@ -5,6 +5,9 @@
 5. Portfolios (buy or sell an asset) 
 6. Asset Detail page
 7. Asset Search
+
 Bonus: Collections (tags, with index pages)
+
 Bonus: Live charting (historical prices only)
+
 Bonus: New price generation algorithm
