@@ -13,24 +13,24 @@
 
 ## Asset
 * `id` PK int FK >- Watchlist.asset_id
-* `symbol` string not null unique
-* `name` string not null
+* `symbol` string not_null unique
+* `name` string not_null
 * `description` string 
 * `ceo` string 
 * `industry` string 
 * `num_employees` int 
 * `year_founded` int 
 * `headquarters` string 
-* `latestPrice` float not null
+* `latestPrice` float not_null
 
 ## Fill
 * `id` PK int 
 * `asset_id` FK >- Asset.id
 * `portfolio_id` FK >- Portfolio.id
-* `price` float not null
-* `size` int not null
-* `side` string not null
-* `timestamp` timestamp not null
+* `price` float not_null
+* `size` int not_null
+* `side` string not_null
+* `timestamp` timestamp not_null
 
 ## Watchlist 
 * `id` PK int
