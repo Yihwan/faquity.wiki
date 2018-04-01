@@ -34,10 +34,10 @@
 * `user_id` int FK >- User.id
 * `asset_id` int
 
-
 ## Portfolio
 * `id` PK int 
 * `user_id` int FK >- User.id
+* `holdings` 
 * `value` float not_null 
 
 # **Bonus**
