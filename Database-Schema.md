@@ -26,8 +26,8 @@
 * `asset_id` FK >- Asset.id
 * `portfolio_id` FK >- Portfolio.id
 * `price` float not_null
-* `size` int not_null
-* `side` string not_null
+* `size` (number of shares) int not_null
+* `side` (buy/sell) string not_null
 * `timestamp` timestamp not_null
 
 ## Watchlist 
