@@ -1,4 +1,5 @@
-`const store = {
+```
+const store = {
   // Entities Slice
   entities: {
 
@@ -86,4 +87,4 @@
     email: "test@test.com"
   }
 };
-`
+```
