@@ -1,5 +1,3 @@
-# **Schema Information**
-
 [![](https://i.imgur.com/SnZX6Jg.png)](https://camo.githubusercontent.com/a98823b8a1ff3ae7947df8538019f4bac063a74d/68747470733a2f2f692e696d6775722e636f6d2f536e5a58364a672e706e67)
 
 ## User
