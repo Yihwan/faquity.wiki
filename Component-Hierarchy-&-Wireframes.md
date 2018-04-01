@@ -1,5 +1,3 @@
-# Robinhood-Clone Component Hierarchy 
-
 ## General 
 * `App`
     * `NavBar`
@@ -18,13 +16,6 @@
 
 ![dashboard watchlist](https://i.imgur.com/NCypBmE.png)
 
-## Asset Index
-* `AssetIndex`
-    * `AssetIndexItem`
-* `FilterMenu`
-
-![asset index](https://i.imgur.com/WNHPybG.png)
-
 ## Asset Detail 
 * `AssetShow`
     * `AssetChart`
@@ -32,3 +23,10 @@
 * `TradeForm`
 
 ![asset detail](https://i.imgur.com/UgYCvMh.png)
+
+# Bonus 
+
+## Collection Index
+* `CollectionIndex`
+    * `CollectionIndexItem`
+* `FilterMenu`
