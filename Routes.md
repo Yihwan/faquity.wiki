@@ -3,8 +3,8 @@
 * `/signup`
 * `/dashboard` - homepage: portfolio performance chart, portfolio, watchlist 
 * `/assets/:symbol` - asset detail page 
-* `/collections/:collectionName` - named collection index 
-* `/assets` - potential "all assets index view," separate from "collections"
+* BONUS: `/collections/:collectionName` - named collection index 
+* BONUS: `/assets` - potential "all assets index view," separate from "collections"
 
 ## API Endpoints
 ### `users`
@@ -13,7 +13,7 @@
 
 ### `assets`
 * `GET /api/assets/:symbol or :id` - returns a single asset 
-* `get /api/assets` - to populate possible "all assets index view," separate from "collections"
+* BONUS: `get /api/assets` - to populate possible "all assets index view," separate from "collections"
 
 ### `watchlists`
 * `GET /api/watchlists/:id` - gets a user's watchlist
@@ -24,4 +24,4 @@
 * `PATCH /api/portfolios/:id` - updates a user's portfolio
 
 ### `collections`
-* `GET /api/collection/:name` - gets a collection to display as an index
+* BONUS: `GET /api/collection/:name` - gets a collection to display as an index
