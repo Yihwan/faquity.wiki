@@ -1,4 +1,3 @@
-`
 const store = {
   // Entities Slice
   entities: {
@@ -87,4 +86,3 @@ const store = {
     email: "test@test.com"
   }
 };
-`
