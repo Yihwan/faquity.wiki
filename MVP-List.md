@@ -6,7 +6,7 @@
 6. Asset Detail page
 7. Asset Search
 
-Bonus: Collections (tags, with index pages)
+Bonus: Collections
 
 Bonus: Live charting (historical prices only)
 
