@@ -47,5 +47,5 @@
 
 ## User Profile: History
 * `HistoricalActivityIndex`
-    * `ActivityIndexItem` - ${activityType} from ${assetName}, ${activityDate}, ${activityAmt}
+    * `ActivityIndexItem` - displays `activityType`, `activityDate`, `activityAmount`, `activityAsset`
 * `Filter` - by `activityDate`, `activityType`, etc.
