@@ -40,7 +40,7 @@
 * `headquarters` string 
 * `latestPrice` float not_null
 
-# **Bonus**
+# **Bonus - !WIP**
 
 ## Collections 
 Collections are essentially "tags," which can be used to display asset index pages. 
