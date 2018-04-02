@@ -1,4 +1,4 @@
-[![](https://i.imgur.com/SnZX6Jg.png)](https://camo.githubusercontent.com/a98823b8a1ff3ae7947df8538019f4bac063a74d/68747470733a2f2f692e696d6775722e636f6d2f536e5a58364a672e706e67)
+[![](https://i.imgur.com/YEFO3R9.png)](https://camo.githubusercontent.com/a98823b8a1ff3ae7947df8538019f4bac063a74d/68747470733a2f2f692e696d6775722e636f6d2f536e5a58364a672e706e67)
 
 ## User
 * `id` PK int 
@@ -9,16 +9,16 @@
 * `password_digest` string not_null unique
 * `session_token` string not_null
 
-## Asset
-* `id` PK int FK >- Watchlist.asset_id
-* `symbol` string not_null unique
-* `name` string not_null
-* `description` string 
-* `ceo` string 
-* `num_employees` int 
-* `year_founded` int 
-* `headquarters` string 
-* `latestPrice` float not_null
+## Portfolio
+* `id` PK int 
+* `user_id` int FK >- User.id not_null
+* `value` float not_null
+* `holdings` json not_null (but can be empty)
+
+## Watchlist 
+* `id` PK int
+* `user_id` int FK >- User.id not_null
+* `asset_id` array FK >- Asset.id not_null (but can be empty)
 
 ## Fill
 * `id` PK int 
@@ -29,16 +29,16 @@
 * `side` (buy/sell) string not_null
 * `timestamp` timestamp not_null
 
-## Watchlist 
-* `id` PK int
-* `user_id` int FK >- User.id
-* `asset_id` int
-
-## Portfolio
+## Asset
 * `id` PK int 
-* `user_id` int FK >- User.id
-* `holdings` 
-* `value` float not_null 
+* `symbol` string not_null unique
+* `name` string not_null
+* `description` string 
+* `ceo` string 
+* `num_employees` int 
+* `year_founded` int 
+* `headquarters` string 
+* `latestPrice` float not_null
 
 # **Bonus**
 
