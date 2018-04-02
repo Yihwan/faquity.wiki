@@ -1,5 +1,5 @@
 ```
-const store = {
+const sampleState = {
   // Entities Slice
   entities: {
 
