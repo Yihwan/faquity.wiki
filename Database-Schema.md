@@ -1,4 +1,4 @@
-[![](https://i.imgur.com/YEFO3R9.png)](https://camo.githubusercontent.com/a98823b8a1ff3ae7947df8538019f4bac063a74d/68747470733a2f2f692e696d6775722e636f6d2f536e5a58364a672e706e67)
+[![](https://i.imgur.com/YEFO3R9.png)](https://camo.githubusercontent.com/d8ed8e59d2b1d310eb9ff79f039d249493d4542c/68747470733a2f2f692e696d6775722e636f6d2f5945464f3352392e706e67)
 
 ## User
 * `id` PK int 
