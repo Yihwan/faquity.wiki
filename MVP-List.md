@@ -1,3 +1,4 @@
+# MVP Features
 1. New account creation, login, and guest/demo login
 2. A production README
 3. Hosting on Heroku 
@@ -6,6 +7,7 @@
 6. Asset Detail page
 7. Asset Search
 
-* Bonus: Collections
-* Bonus: Live charting (historical prices only)
-* Bonus: New price generation algorithm
+# Bonus Features
+1. Collections, with filtering and sorting capabilities 
+2. Live charting (historical prices only)
+3. New price generation algorithm
