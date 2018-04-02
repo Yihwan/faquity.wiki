@@ -24,9 +24,28 @@
 
 ![asset detail](https://i.imgur.com/UgYCvMh.png)
 
-# Bonus 
+# Bonus - !WIP
 
 ## Collection Index
 * `CollectionIndex`
     * `CollectionIndexItem`
 * `FilterMenu`
+
+## User Profile 
+* `currentUserBlock` - displays username and current portfolio value
+* `profileTabs` - `Portfolio`, `Watchlist`, `History`
+
+## User Profile: Portfolio
+* `PortfolioIndex`
+    * `PortfolioIndexItem`
+* `PortfolioSidebar` - possible chart
+
+## User Profile: Watchlist
+* `WatchlistIndex`
+    * `WatchlistIndexItem`
+* `WatchlistSidebar` - possible chart
+
+## User Profile: History
+* `HistoricalActivityIndex`
+    * `ActivityIndexItem` - ${activityType} from ${assetName}, ${activityDate}, ${activityAmt}
+* `Filter` - by `activityDate`, `activityType`, etc.
