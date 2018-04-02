@@ -6,8 +6,6 @@
 6. Asset Detail page
 7. Asset Search
 
-Bonus: Collections
-
-Bonus: Live charting (historical prices only)
-
-Bonus: New price generation algorithm
+* Bonus: Collections
+* Bonus: Live charting (historical prices only)
+* Bonus: New price generation algorithm
