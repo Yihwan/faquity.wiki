@@ -12,8 +12,8 @@
 ## Portfolio
 * `id` PK int 
 * `user_id` int FK >- User.id not_null
-* `value` float not_null
-* `holdings` json not_null (but can be empty)
+* `value` float not_null (probably can remove, it is the sum of holdings)
+* `holdings` json not_null (the key is an asset id, the value is the size of holding or number of shares owned)
 
 ## Watchlist 
 * `id` PK int
@@ -24,7 +24,7 @@
 * `id` PK int 
 * `asset_id` FK >- Asset.id
 * `portfolio_id` FK >- Portfolio.id
-* `price` float not_null
+* `price` float not_null 
 * `size` (number of shares) int not_null
 * `side` (buy/sell) string not_null
 * `timestamp` timestamp not_null
