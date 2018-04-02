@@ -11,3 +11,5 @@
 1. Collections, with filtering and sorting capabilities 
 2. Live charting (historical prices only)
 3. New price generation algorithm
+
+**[Project Roadmap link !WIP](https://docs.google.com/spreadsheets/d/1zQHVvhksIBG5YNL9fKNCJiyf4tXOYytAwcO1DDT-8s4)**
