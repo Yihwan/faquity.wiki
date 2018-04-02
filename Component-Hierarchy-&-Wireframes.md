@@ -24,7 +24,7 @@
 
 ![asset detail](https://i.imgur.com/UgYCvMh.png)
 
-# Bonus - !WIP
+# **Bonus - !WIP**
 
 ## Collection Index
 * `CollectionIndex`
