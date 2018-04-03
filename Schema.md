@@ -11,7 +11,7 @@
 |`email` |string | not_null unique|
 | `buying_power`| integer | not_null |
 | `password_digest`|string| not_null|
-|`session_token`| string| not_null|
+|`session_token`| string| not_null unique|
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
