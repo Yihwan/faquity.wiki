@@ -10,7 +10,7 @@
 |`last_name`| string| not_null|
 |`email` |string | not_null unique|
 | `buying_power`| integer | not_null |
-| `password_digest`|string| not_null unique|
+| `password_digest`|string| not_null|
 |`session_token`| string| not_null|
 * index on `email, unique: true`
 * index on `session_token, unique: true`
@@ -24,8 +24,6 @@
 | `holdings` | object | not_null|
 * `user_id` references `users`
 * index on `user_id`
-
-*** can probably delete `value` since it will be calculated with `holdings`? holdings is an object where keys are asset_ids and values are number of assets held. 
 
 ## `watchlists`
 | column name | data type | details |
@@ -42,8 +40,8 @@
 | column name | data type | details |
 |---|:---:|:---:|
 | `id`| integer | not_null PK |
-| `asset_id`| integer | FK >- Asset.id |
-| `portfolio_id` | integer | FK >- Portfolio.id |
+| `asset_id`| integer | not_null FK >- Asset.id |
+| `portfolio_id` | integer | not_null FK >- Portfolio.id |
 | `price` |float| not_null |
 | `size`| integer| not_null|
 | `side`| string | not_null |
@@ -58,13 +56,14 @@
 |---|:---:|:---:|
 | `id` | integer | not_null PK | 
 | `symbol` | string | not_null unique|
-| `name` | string | not_null|
+| `name` | string | not_null unique|
 | `description` |string |
 | `ceo`| string| |
 | `num_employees` |integer |  |
 | `year_founded` |integer | |
 | `headquarters` |string | |
 | `latestPrice`| float| not_null |
+* index on `symbol`
 
 # **Bonus - !WIP**
 
