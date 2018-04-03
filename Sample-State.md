@@ -73,7 +73,8 @@ const sampleState = {
 
   errors: {
     login: ["Password does not match email"],
-    tradeForm: ["You do not have enough buying power."]
+    tradeForm: ["Insufficient buying power."],
+    tradeForm: ["Insufficient number of assets."],
   },
 
   session: {
