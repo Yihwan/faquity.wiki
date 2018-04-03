@@ -1,5 +1,5 @@
 # MVP List
-Robinhood-clone, a Robinhood clone, is a browser-based asset-trading application that includes basic buy/sell, watchlist creation, and market research capabilities. 
+Faquity, a Robinhood clone, is a browser-based asset-trading application that includes basic buy/sell, watchlist creation, and market research capabilities. 
 
 ### 1. Hosting on Heroku (04/03/2018)
 
