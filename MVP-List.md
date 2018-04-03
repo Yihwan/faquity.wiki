@@ -7,22 +7,37 @@ Robinhood-clone, a Robinhood clone, is a browser-based asset-trading application
 * Users can sign up, sign in, log out
 * Users can use a demo login without signing up 
 * Users can't access the platform at all without logging in 
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
 
 ### 3. Watchlists (04/06/2018, 2 days)
 * Users can "watch" or follow an asset without buying it. 
 * Users can track watched asset metrics (e.g., price, price change) on a dashboard sidebar. 
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
 
 ### 4. Portfolios (04/10/2018, 2 days) 
 * Users can buy or sell an asset. 
 * Users can track portfolio metrics (e.g., %/amt gain) on a dashboard sidebar. 
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
 
 ### 5. Asset Detail (04/11/2018, 1 day) 
 * Users can conduct basic market research on an asset. 
 * Includes sidebar to trade asset as well as basic information about the asset. 
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
 
 ### 6. Asset Search (04/12/2018, 1 day) 
 * Users can search assets in a search field in the primary NavBar. 
 * Results will populate in a dropdown - there is no separate search index page. 
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
 
 ### 7. Production README (04/13/2018, 0.5 days)
 
