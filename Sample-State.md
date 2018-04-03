@@ -7,10 +7,10 @@ const sampleState = {
     users: {
       2: {
         id: 2,
-        first_name: "Vincent",
-        last_name: "Adultman",
+        firstName: "Vincent",
+        lastName: "Adultman",
         email: "vincentadultman@businessfactory.com",
-        buying_power: 1000000
+        buyingPower: 1000000
       }
     },
 
@@ -18,7 +18,7 @@ const sampleState = {
     portfolios: {
       2: {
         id: 2,
-        user_id: 2,
+        userId: 2,
         value: 1000,
 
         // holdings are key-value pairs, where key is the asset_id,
@@ -33,18 +33,18 @@ const sampleState = {
     watchlists: {
       2: {
         id: 2,
-        user_id: 2,
+        userId: 2,
 
         // Watched assets are stored as an array of Asset.id values
-        asset_id: [1]
+        assetId: [1]
       }
     },
 
     fills: {
       1192: {
         id: 1192,
-        asset_id: 1,
-        portfolio_id: 2,
+        assetId: 1,
+        portfolioId: 2,
         price: 100,
         size: 10,
         side: "buy",
@@ -59,8 +59,8 @@ const sampleState = {
         name: "E Corp",
         description: "E Corp is a multinational conglomerate that makes..",
         ceo: "Phillip Price",
-        num_employees: 231000,
-        year_founded: 1901,
+        numEmployees: 231000,
+        yearFounded: 1901,
         headquarters: "New York, NY",
         latestPrice: 100
       }
