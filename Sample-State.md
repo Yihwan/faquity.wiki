@@ -1,9 +1,9 @@
-```
+```JS
 const sampleState = {
-  // Entities Slice
+
   entities: {
 
-    // Users Sub-slice
+
     users: {
       2: {
         id: 2,
@@ -14,7 +14,7 @@ const sampleState = {
       }
     },
 
-    // Portfolios Sub-slice
+
     portfolios: {
       2: {
         id: 2,
@@ -30,7 +30,6 @@ const sampleState = {
       }
     },
 
-    // Watchlists Sub-slice
     watchlists: {
       2: {
         id: 2,
@@ -41,7 +40,6 @@ const sampleState = {
       }
     },
 
-    // Fills Sub-slice
     fills: {
       1192: {
         id: 1192,
@@ -54,7 +52,6 @@ const sampleState = {
       }
     },
 
-    // Assets Sub-slice
     assets: {
       1: {
         id: 1,
@@ -70,18 +67,15 @@ const sampleState = {
     }
   },
 
-  // UI Slice
   ui: {
     loading: true/false
   },
 
-  // Errors Slice
   errors: {
     login: ["Password does not match email"],
     tradeForm: ["You do not have enough buying power."]
   },
 
-  // Session Slice
   session: {
     id: 100,
     email: "test@test.com"
