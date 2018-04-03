@@ -20,6 +20,7 @@
 
 ### `assets`
 * `GET /api/assets/:id` - returns a single asset 
+* `GET /api/assets/search?:query=query_val` - searches assets 
 * BONUS: `get /api/assets` - to populate possible "all assets index view," separate from "collections"
 
 ### `watchlists`
