@@ -9,7 +9,7 @@
 * `SignupPage` 
     * `SignupForm`
 
-![login page](https://i.imgur.com/undefined.png)
+![signup page](https://i.imgur.com/a8b8XdB.png)
 
 ## Login
 * `LoginPage` 
