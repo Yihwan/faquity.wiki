@@ -12,6 +12,8 @@
 | `buying_power`| integer | not_null |
 | `password_digest`|string| not_null unique|
 |`session_token`| string| not_null|
+* index on `email, unique: true`
+* index on `session_token, unique: true`
 
 ## `portfolios`
 | column name | data type | details |
@@ -20,6 +22,8 @@
 |`user_id`| integer | FK >- User.id not_null |
 | `value` | float | not_null  |
 | `holdings` | object | not_null|
+* `user_id` references `users`
+* index on `user_id`
 
 ## `watchlists`
 | column name | data type | details |
@@ -27,6 +31,10 @@
 | `id` | integer | not_null PK |
 | `user_id` | integer | FK >- User.id not_null |
 | `asset_id`| array |FK >- Asset.id not_null |
+* `user_id` references `users`
+* `asset_id` references `assets`
+* index on `user_id`
+* index on `asset_id`
 
 ## `fills`
 | column name | data type | details |
@@ -38,6 +46,10 @@
 | `size`| integer| not_null|
 | `side`| string | not_null |
 | `timestamp`| timestamp | not_null |
+* `portfolio_id` references `portfolios`
+* `asset_id` references `assets`
+* index on `asset_id`
+* index on `portfolio_id`
 
 ## `assets`
 | column name | data type | details |
