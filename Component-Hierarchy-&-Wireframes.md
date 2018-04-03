@@ -9,9 +9,13 @@
 * `SignupPage` 
     * `SignupForm`
 
+![login page](https://i.imgur.com/undefined.png)
+
 ## Login
 * `LoginPage` 
     * `LoginForm`
+
+![login page](https://i.imgur.com/oNxJhrr.png)
 
 ## Dashboard + Watchlist 
 * `WatchlistIndex` 
