@@ -11,23 +11,24 @@ Faquity, a Robinhood clone, is a browser-based asset-trading application that in
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-### 3. Watchlists (04/06/2018, 2 days)
-* Users can "watch" or follow an asset without buying it. 
-* Users can track watched asset metrics (e.g., price, price change) on a dashboard sidebar. 
+### 3. Dashboard + Portfolio (04/10/2018, 2 days) 
+* Users can see an index of possible assets. 
+* Users can track portfolio amount. 
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-### 4. Portfolios (04/10/2018, 2 days) 
+### 4. Asset Detail (04/11/2018, 2 days) 
 * Users can buy or sell an asset. 
-* Users can track portfolio metrics (e.g., %/amt gain) on a dashboard sidebar. 
-* Adequate styling
-* Smooth, bug-free navigation
-* Adequate and appropriate seeds to demonstrate the feature
-
-### 5. Asset Detail (04/11/2018, 1 day) 
 * Users can conduct basic market research on an asset. 
 * Includes sidebar to trade asset as well as basic information about the asset. 
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
+
+### 5. Watchlist (04/06/2018, 1 day)
+* Users can "watch" or follow an asset without buying it. 
+* Users can track watched asset metrics (e.g., price, price change) on a dashboard sidebar. 
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
