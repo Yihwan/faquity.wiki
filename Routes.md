@@ -1,9 +1,12 @@
+## HTML 
+* `GET /StaticPagesController#root`
+
 ## Frontend Routes 
 * `/login`
 * `/signup`
 * `/dashboard` - homepage: portfolio performance chart, portfolio, watchlist 
 * `/assets/:symbol` - asset detail page 
-* BONUS: `/collections/:collectionName` - named collection index 
+* BONUS: `/collections/:collection_name` - named collection index 
 * BONUS: `/assets` - potential "all assets index view," separate from "collections"
 
 ## API Endpoints
@@ -16,20 +19,21 @@
 * `DELETE /api/session` logout
 
 ### `assets`
-* `GET /api/assets/:symbol or :id` - returns a single asset 
+* `GET /api/assets/:id` - returns a single asset 
 * BONUS: `get /api/assets` - to populate possible "all assets index view," separate from "collections"
 
 ### `watchlists`
-* `GET /api/watchlists/:watchlistId` - gets a user's watchlist
-* `PATCH /api/watchlists/:watchlistId` - updates a user's watchlist  
+* `GET /api/watchlists/:watchlist_id` - gets a user's watchlist
+* `DELETE /api/watchlists/:watchlist_id` - removes an asset from watchlist
+* `POST /api/watchlists/:watchlist_id` - adds an asset to watchlist 
 
 ### `portfolios`
-* `GET /api/portfolios/:portfolioId` - gets a user's portfolio
-* `PATCH /api/portfolios/:portfolioId` - updates a user's portfolio
+* `GET /api/portfolios/:portfolio_id` - gets a user's portfolio
+* `PATCH /api/portfolios/:portfolio_id` - updates a user's portfolio
 
 ### `fills`
 * `GET /api/fills` - gets entire orderbook
-* `GET /api/fills/:fillId` - gets a single order 
+* `GET /api/fills/:fill_id` - gets a single order 
 * `POST /api/fills` - places a new order 
 
 ### `collections`
