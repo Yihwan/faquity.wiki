@@ -5,9 +5,13 @@
     * `MainPage`
     * `Footer`
 
-## Session Form 
-* `SessionFormModal` 
-    * `SessionForm`
+## Signup
+* `SignupPage` 
+    * `SignupForm`
+
+## Login
+* `LoginPage` 
+    * `LoginForm`
 
 ## Dashboard + Watchlist 
 * `WatchlistIndex` 
