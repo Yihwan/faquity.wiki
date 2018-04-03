@@ -1,6 +1,7 @@
 Welcome to the robinhood-clone wiki!
 
 # Robinhood-clone Proposal 
+[Robinhood-clone Live!](https:google.com)
 
 + [MVP List](https://github.com/Yihwan/robinhood-clone/wiki/MVP-List)
 + [Database Schema](https://github.com/Yihwan/robinhood-clone/wiki/Schema)
