@@ -1,11 +1,9 @@
 Welcome to the robinhood-clone wiki!
 
-# Robinhood-clone Design Documents
-[Robinhood-clone Live](https://google.com)
+# Robinhood-clone Proposal 
 
 + [MVP List](https://github.com/Yihwan/robinhood-clone/wiki/MVP-List)
-+ [Component Hierarchy + Wireframes](https://github.com/Yihwan/robinhood-clone/wiki/Component-Hierarchy-&-Wireframes)
-+ [Sample State](https://github.com/Yihwan/robinhood-clone/wiki/Sample-State)
++ [Database Schema](https://github.com/Yihwan/robinhood-clone/wiki/Database-Schema)
 + [Routes](https://github.com/Yihwan/robinhood-clone/wiki/Routes) 
-+ [Schema](https://github.com/Yihwan/robinhood-clone/wiki/Database-Schema)
-
++ [Sample State](https://github.com/Yihwan/robinhood-clone/wiki/Sample-State)
++ [Component Hierarchy + Wireframes](https://github.com/Yihwan/robinhood-clone/wiki/Component-Hierarchy-&-Wireframes)
