@@ -36,7 +36,7 @@ const sampleState = {
         user_id: 2,
 
         // Watched assets are stored as an array of Asset.id values
-        asset_id: [1192]
+        asset_id: [1]
       }
     },
 
