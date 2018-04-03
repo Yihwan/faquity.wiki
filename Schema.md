@@ -24,6 +24,7 @@
 | `holdings` | object | not_null|
 * `user_id` references `users`
 * index on `user_id`
+
 *** can probably delete `value` since it will be calculated with `holdings`? holdings is an object where keys are asset_ids and values are number of assets held. 
 
 ## `watchlists`
