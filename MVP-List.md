@@ -1,11 +1,30 @@
 # MVP Features
-1. New account creation, login, and guest/demo login
-2. A production README
-3. Hosting on Heroku 
-4. Watchlists ("follow" or "watch" an asset)
-5. Portfolios (buy or sell an asset) 
-6. Asset Detail page
-7. Asset Search
+Robinhood-clone, a Robinhood clone, is a browser-based asset-trading application that includes basic buy/sell, watchlist creation, and market research capabilities. 
+
+### 1. Hosting on Heroku (04/03/2018)
+
+### 2. New account creation, login, and guest/demo login (04,04/2018, 2 days)
+* Users can sign up, sign in, log out
+* Users can use a demo login without signing up 
+* Users can't access the platform at all without logging in 
+
+### 3. Watchlists (04/06/2018, 2 days)
+* Users can "watch" or follow an asset without buying it. 
+* Users can track watched asset metrics (e.g., price, price change) on a dashboard sidebar. 
+
+### 4. Portfolios (04/10/2018, 2 days) 
+* Users can buy or sell an asset. 
+* Users can track portfolio metrics (e.g., %/amt gain) on a dashboard sidebar. 
+
+### 5. Asset Detail (04/11/2018, 1 day) 
+* Users can conduct basic market research on an asset. 
+* Includes sidebar to trade asset as well as basic information about the asset. 
+
+### 6. Asset Search (04/12/2018, 1 day) 
+* Users can search assets in a search field in the primary NavBar. 
+* Results will populate in a dropdown - there is no separate search index page. 
+
+### 7. Production README (04/13/2018, 0.5 days)
 
 # Bonus Features
 1. Collections, with filtering and sorting capabilities 
@@ -13,3 +32,4 @@
 3. New price generation algorithm
 
 **[Project Roadmap link !WIP](https://docs.google.com/spreadsheets/d/1zQHVvhksIBG5YNL9fKNCJiyf4tXOYytAwcO1DDT-8s4)**
+(this is for my personal notes/project management)
