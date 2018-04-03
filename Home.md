@@ -1,7 +1,7 @@
 Welcome to the robinhood-clone wiki!
 
 # Faquity Proposal 
-[Faquity-clone Live](https://google.com)
+[Faquity Live](https://google.com)
 
 + [MVP List](https://github.com/Yihwan/robinhood-clone/wiki/MVP-List)
 + [Database Schema](https://github.com/Yihwan/robinhood-clone/wiki/Schema)
