@@ -6,7 +6,6 @@ Faquity, a Robinhood clone, is a browser-based asset-trading application that in
 ### 2. New account creation, login, and guest/demo login (04,04/2018, 2 days)
 * Users can sign up, sign in, log out
 * Users can use a demo login without signing up 
-* Users can't access the platform at all without logging in 
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
