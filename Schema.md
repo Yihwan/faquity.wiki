@@ -20,10 +20,10 @@
 |---|:---:|:---:|
 |`id`| integer | not_null PK | 
 |`user_id`| integer | FK >- User.id not_null |
-| `value` | float | not_null  |
-| `holdings` | object | not_null|
+| `fills` | array | not_null|
 * `user_id` references `users`
 * index on `user_id`
+* `fills` is an array of Fills.ids 
 
 ## `watchlists`
 | column name | data type | details |
